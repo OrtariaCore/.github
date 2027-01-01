@@ -40,7 +40,7 @@ Open models made this possible. We want to make it **practical**.
 - **Measure, don't vibe.** Every release ships with exact KL divergence against the full-precision reference, a functional benchmark against the official API, and reproducible commands. If we lose quality, we say how much.
 - **No hype, no "lossless".** A 3-bit model is not the original. We publish the trade-offs next to the numbers, including where we lose.
 - **Everything open.** Code, quantized weights, eval tasks, raw outputs, reports. Fork it, check it, beat it.
-- **Make it easy.** Each project includes a guide your AI agent can follow to install it for you. Running a 95B model locally shouldn't require a weekend.
+- **Make it easy.** One line installs the engine, a second gets the model for your card, a third starts it. Running a 95B model locally shouldn't require a weekend.
 
 ### `>` releases
 
@@ -49,7 +49,9 @@ Open models made this possible. We want to make it **practical**.
 | [**NemoChonk**](https://github.com/OrtariaCore/NemoChonk) | Mistral 5 Nano · 95B MoE | GeForce, 8 GB and more · 32 GB RAM | 381 tok/s in prose on an RTX 5090 · 198 on an RTX 3090 · 77 on an RTX 3070 |
 | [**Glimmer**](https://github.com/OrtariaCore/Glimmer) | Muse Glimmer 1.5 · 30B | GeForce, 12 GB and more · 16 GB RAM | 216 tok/s in prose on an RTX 5090 · 107 on an RTX 3090 · up to 1M tokens of context on 24 GB |
 | [**Qwen4**](https://github.com/OrtariaCore/Qwen4) | Qwen4 · 35B-A3B | GeForce, 8 GB and more · 16 GB RAM | 343 tok/s in prose on an RTX 5090 · 209 on an RTX 3090 · 81 on an 8 GB RTX 4060 Ti |
-| [**Engine**](https://github.com/OrtariaCore/OrtariaCore) | the three models | Linux; Windows as a test version | installs in one command, OpenAI-compatible |
+| [**Engine**](https://github.com/OrtariaCore/OrtariaCore) | the three models | GeForce RTX 3000, 4000 and 5000 · Linux; Windows as a test version | one line to install, `ortariacore get` and `ortariacore run`, OpenAI-compatible |
+
+**OrtariaCore is the engine.** An application, **Ortaria**, is coming as a separate project. Both are free and open source.
 
 ### `>` the rules every release follows
 
